@@ -1,0 +1,10 @@
+2026/10/30 12:00:00 203.0.113.10:51234 accepted tcp198.51.100.20:443 [VLESS_INBOUND -> proxy] email: alice@example.com
+2026/10/30 12:01:00 203.0.113.11:51235 accepted tcp198.51.100.20:443 [VLESS_INBOUND -> proxy] email: alice@example.com
+2026/10/30 12:02:00 198.51.100.20:51236 accepted tcp198.51.100.20:443 [VLESS_INBOUND -> proxy] email: alice@example.com
+2026/10/30 12:00:30 198.51.100.30:51237 accepted tcp198.51.100.20:443 [VLESS_INBOUND -> proxy] email: bob@example.com
+2026/10/30 12:01:30 [2001:db8::5]:51238 accepted tcp198.51.100.20:443 [VLESS_INBOUND -> proxy] email: bob@example.com
+2026/10/30 12:03:00 worker from tcp:203.0.113.99:45678 accepted tcp10.0.0.1:443 [IN -> OUT] email: carol@example.com
+2026/10/30 11:00:00 203.0.113.50:51239 accepted tcp198.51.100.20:443 [VLESS_INBOUND -> proxy] email: alice@example.com
+2026/10/30 12:04:00 203.0.113.60:51240 rejected tcp198.51.100.20:443 [VLESS_INBOUND -> proxy] email: alice@example.com
+2026/10/30 12:04:00 203.0.113.61:51241 accepted tcp198.51.100.20:443 [VLESS_INBOUND -> proxy]
+2026/10/30 12:04:00 some internal error without useful fields
